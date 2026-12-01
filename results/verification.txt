@@ -1,0 +1,9 @@
+Verification recorded 2026-12-01.
+Local Triton 3.9.0 and PyTorch 2.15.0+cpu.
+Triton CPU interpreter: 144 numerical cases passed at rtol=1e-4 and atol=1e-6.
+Eight local unit tests passed. Verified feedback isolation, malformed and duplicate proposals, and seeded random search.
+Claude CLI: a live adapter smoke test parsed JSON and reported claude-sonnet-5-5 and token usage.
+Colab: L4 and A100 allocations failed with HTTP 503 before assignment. A fresh L4 retry had the same outcome.
+Colab REST fallback: runtime specs returned permission denied with SERVICE_DISABLED.
+Resource check: no project GPU assignment remained active.
+GPU timing and the measured replay comparison are pending.
